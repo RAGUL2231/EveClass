@@ -1,0 +1,201 @@
+Order_ID,Product,Category,Quantity,Unit_Price,Discount,Region,Rating
+ORD0001,Coffee,Groceries,4,370.08,15,South,3.8
+ORD0002,Desk,Furniture,5,12819.39,0,East,4.5
+ORD0003,Coffee,Groceries,5,376.36,0,West,4.1
+ORD0004,Cooking Oil,Groceries,3,155.54,0,North,3.1
+ORD0005,Sneakers,Clothing,6,2949.04,15,North,4.0
+ORD0006,Mouse,Electronics,6,627.54,0,South,3.1
+ORD0007,T-Shirt,Clothing,4,715.09,10,South,4.5
+ORD0008,Snacks,Groceries,2,47.87,5,East,4.4
+ORD0009,Snacks,Groceries,3,49.25,0,South,2.8
+ORD0010,Speaker,Electronics,3,1800.3,10,East,3.5
+ORD0011,Lamp,Furniture,8,1408.32,5,West,3.0
+ORD0012,Office Chair,Furniture,3,6190.46,20,East,3.9
+ORD0013,Desk,Furniture,3,12161.47,0,South,4.9
+ORD0014,Speaker,Electronics,5,1685.78,10,West,3.6
+ORD0015,Jeans,Clothing,6,1679.83,5,South,3.5
+ORD0016,Speaker,Electronics,4,1893.97,15,East,3.8
+ORD0017,Cooking Oil,Groceries,2,170.65,10,West,5.0
+ORD0018,Rice,Groceries,4,77.66,20,North,4.2
+ORD0019,Lamp,Furniture,8,1594.0,0,South,5.0
+ORD0020,Snacks,Groceries,3,47.93,0,West,5.0
+ORD0021,Keyboard,Electronics,4,1253.26,5,East,3.9
+ORD0022,Keyboard,Electronics,5,1201.22,15,North,3.8
+ORD0023,Rice,Groceries,6,77.45,10,North,3.9
+ORD0024,Keyboard,Electronics,7,1184.47,0,West,3.2
+ORD0025,Keyboard,Electronics,5,1220.36,15,South,2.4
+ORD0026,Mouse,Electronics,4,574.72,10,West,4.1
+ORD0027,Lamp,Furniture,2,1601.03,0,North,2.7
+ORD0028,Headphones,Electronics,2,853.15,15,South,3.9
+ORD0029,Jacket,Clothing,1,3379.78,5,South,5.0
+ORD0030,Sneakers,Clothing,1,2762.49,10,North,4.0
+ORD0031,Rice,Groceries,6,85.44,15,North,3.6
+ORD0032,T-Shirt,Clothing,5,701.59,0,South,2.4
+ORD0033,Keyboard,Electronics,4,1174.35,20,South,4.3
+ORD0034,Desk,Furniture,6,12068.03,15,East,2.9
+ORD0035,Snacks,Groceries,3,50.92,20,West,3.7
+ORD0036,Rice,Groceries,6,81.2,10,East,3.3
+ORD0037,Jeans,Clothing,6,1806.52,0,East,5.0
+ORD0038,Desk,Furniture,5,12526.7,10,North,3.7
+ORD0039,Headphones,Electronics,7,891.06,25,West,4.5
+ORD0040,Monitor,Electronics,3,8976.73,15,South,3.9
+ORD0041,Cooking Oil,Groceries,5,158.94,25,South,3.8
+ORD0042,Cooking Oil,Groceries,4,149.92,20,South,4.2
+ORD0043,Monitor,Electronics,3,8089.56,0,East,4.5
+ORD0044,Snacks,Groceries,2,47.91,15,West,3.6
+ORD0045,Sneakers,Clothing,2,2593.99,10,East,4.9
+ORD0046,Snacks,Groceries,3,47.24,15,East,5.0
+ORD0047,Headphones,Electronics,4,834.1,5,South,2.9
+ORD0048,Coffee,Groceries,4,357.64,10,East,4.7
+ORD0049,Rice,Groceries,3,80.11,0,South,3.9
+ORD0050,Office Chair,Furniture,4,6615.43,10,North,2.9
+ORD0051,Desk,Furniture,6,11473.14,15,South,4.7
+ORD0052,Jeans,Clothing,8,1759.87,20,West,4.3
+ORD0053,Headphones,Electronics,3,876.11,0,West,2.2
+ORD0054,Desk,Furniture,3,11334.94,25,West,5.0
+ORD0055,Lamp,Furniture,3,1549.3,5,North,4.1
+ORD0056,Speaker,Electronics,6,1896.86,10,West,5.0
+ORD0057,Desk,Furniture,3,11329.29,5,South,4.3
+ORD0058,Jeans,Clothing,2,1798.07,20,East,4.0
+ORD0059,Sneakers,Clothing,5,2602.03,15,South,5.0
+ORD0060,Snacks,Groceries,5,50.7,10,East,4.1
+ORD0061,Headphones,Electronics,1,855.59,20,South,4.2
+ORD0062,Jeans,Clothing,6,1658.11,15,East,4.1
+ORD0063,Coffee,Groceries,3,370.54,10,West,4.0
+ORD0064,Snacks,Groceries,4,48.31,0,South,3.5
+ORD0065,Snacks,Groceries,3,53.82,10,West,3.3
+ORD0066,Cooking Oil,Groceries,2,148.15,0,East,4.0
+ORD0067,Rice,Groceries,2,83.06,5,West,5.0
+ORD0068,Monitor,Electronics,2,8519.9,10,East,3.5
+ORD0069,Mouse,Electronics,5,585.41,20,North,2.9
+ORD0070,Lamp,Furniture,5,1552.23,10,South,2.4
+ORD0071,Rice,Groceries,2,75.32,5,South,4.1
+ORD0072,Jeans,Clothing,5,1754.87,20,South,2.4
+ORD0073,Cooking Oil,Groceries,4,166.2,5,West,4.1
+ORD0074,Bookshelf,Furniture,10,7573.79,10,East,5.0
+ORD0075,Snacks,Groceries,1,49.46,25,North,3.1
+ORD0076,Mouse,Electronics,4,558.29,0,North,3.8
+ORD0077,Jeans,Clothing,3,1743.0,0,North,3.0
+ORD0078,T-Shirt,Clothing,5,698.82,5,South,2.0
+ORD0079,Jeans,Clothing,2,1751.25,10,North,4.2
+ORD0080,Keyboard,Electronics,2,1130.54,5,North,4.4
+ORD0081,Jeans,Clothing,3,1819.93,20,North,5.0
+ORD0082,Rice,Groceries,6,84.55,15,West,4.5
+ORD0083,Jeans,Clothing,2,1775.24,0,North,2.4
+ORD0084,Keyboard,Electronics,6,1243.24,0,North,2.9
+ORD0085,T-Shirt,Clothing,1,644.45,25,North,4.5
+ORD0086,Snacks,Groceries,4,53.04,10,East,4.2
+ORD0087,Rice,Groceries,4,81.23,10,East,4.1
+ORD0088,T-Shirt,Clothing,5,707.5,15,South,4.0
+ORD0089,Speaker,Electronics,4,1769.76,5,South,2.9
+ORD0090,Sneakers,Clothing,6,2969.51,0,West,3.5
+ORD0091,Coffee,Groceries,2,333.45,25,East,3.8
+ORD0092,Rice,Groceries,4,78.65,10,South,3.5
+ORD0093,Keyboard,Electronics,2,1179.67,15,West,2.3
+ORD0094,Keyboard,Electronics,4,1122.99,5,South,3.5
+ORD0095,Headphones,Electronics,4,897.33,5,West,3.6
+ORD0096,Rice,Groceries,5,85.14,5,North,3.5
+ORD0097,Coffee,Groceries,2,352.37,0,East,4.6
+ORD0098,Jacket,Clothing,5,3095.57,20,West,5.0
+ORD0099,Keyboard,Electronics,3,1266.52,5,West,4.6
+ORD0100,Cooking Oil,Groceries,3,155.89,0,West,3.1
+ORD0101,Cooking Oil,Groceries,4,159.76,0,South,4.2
+ORD0102,Coffee,Groceries,3,331.16,0,West,4.5
+ORD0103,Lamp,Furniture,3,1491.6,25,West,4.1
+ORD0104,Bookshelf,Furniture,3,7083.45,5,East,3.4
+ORD0105,Coffee,Groceries,4,333.87,25,North,3.6
+ORD0106,Lamp,Furniture,3,1410.97,20,East,3.0
+ORD0107,Desk,Furniture,4,12191.42,15,North,4.1
+ORD0108,Bookshelf,Furniture,7,7970.99,15,East,3.7
+ORD0109,Jacket,Clothing,4,3408.43,10,North,3.8
+ORD0110,Jacket,Clothing,2,3279.63,5,West,5.0
+ORD0111,Snacks,Groceries,2,51.34,0,East,4.3
+ORD0112,Rice,Groceries,6,76.19,5,South,4.8
+ORD0113,Jacket,Clothing,7,3148.83,10,South,3.9
+ORD0114,Headphones,Electronics,9,959.42,15,South,4.1
+ORD0115,Jeans,Clothing,4,1719.03,5,West,4.2
+ORD0116,Mouse,Electronics,2,626.34,25,North,3.1
+ORD0117,Desk,Furniture,3,12831.17,15,West,3.8
+ORD0118,Jacket,Clothing,4,3001.26,10,East,4.4
+ORD0119,Rice,Groceries,4,80.21,10,North,4.3
+ORD0120,Sneakers,Clothing,7,2734.3,10,North,3.6
+ORD0121,Snacks,Groceries,2,47.23,0,South,3.8
+ORD0122,Rice,Groceries,4,74.05,20,South,3.1
+ORD0123,Rice,Groceries,6,78.65,10,North,2.2
+ORD0124,Rice,Groceries,2,75.12,0,South,4.6
+ORD0125,Snacks,Groceries,6,51.23,5,South,3.5
+ORD0126,T-Shirt,Clothing,4,707.44,0,South,2.9
+ORD0127,Keyboard,Electronics,4,1249.52,10,East,2.7
+ORD0128,Jeans,Clothing,1,1675.03,5,East,3.5
+ORD0129,Monitor,Electronics,3,8459.14,5,North,5.0
+ORD0130,Sneakers,Clothing,2,2671.91,10,North,4.1
+ORD0131,Rice,Groceries,2,78.22,5,North,4.5
+ORD0132,Cooking Oil,Groceries,2,171.0,0,North,2.0
+ORD0133,Snacks,Groceries,3,52.56,10,West,4.4
+ORD0134,Sneakers,Clothing,4,2937.17,25,South,3.9
+ORD0135,Jeans,Clothing,2,1748.47,20,South,3.0
+ORD0136,Office Chair,Furniture,6,6428.78,10,East,3.2
+ORD0137,Jeans,Clothing,2,1755.57,0,South,4.6
+ORD0138,Keyboard,Electronics,7,1212.03,20,West,3.5
+ORD0139,Sneakers,Clothing,3,2593.27,15,South,2.1
+ORD0140,Office Chair,Furniture,5,5985.69,5,West,3.4
+ORD0141,T-Shirt,Clothing,6,752.13,0,South,4.3
+ORD0142,Jacket,Clothing,4,3446.86,0,West,4.4
+ORD0143,Bookshelf,Furniture,1,7949.2,10,East,2.6
+ORD0144,Keyboard,Electronics,3,1232.32,10,North,4.0
+ORD0145,Mouse,Electronics,3,585.04,15,North,5.0
+ORD0146,T-Shirt,Clothing,4,741.6,10,West,3.0
+ORD0147,Keyboard,Electronics,2,1161.94,20,North,2.8
+ORD0148,Speaker,Electronics,4,1896.4,10,North,3.5
+ORD0149,Cooking Oil,Groceries,3,152.05,20,West,4.6
+ORD0150,Cooking Oil,Groceries,5,168.76,20,East,5.0
+ORD0151,Jeans,Clothing,3,1767.27,0,South,4.1
+ORD0152,Cooking Oil,Groceries,1,162.87,0,West,2.3
+ORD0153,Keyboard,Electronics,3,1283.75,0,North,3.4
+ORD0154,Jacket,Clothing,5,3411.17,20,South,4.8
+ORD0155,Mouse,Electronics,5,594.03,5,East,3.9
+ORD0156,Office Chair,Furniture,4,6217.79,0,South,2.5
+ORD0157,Sneakers,Clothing,4,3021.68,10,East,5.0
+ORD0158,Mouse,Electronics,4,646.21,15,West,3.7
+ORD0159,Desk,Furniture,6,12683.96,10,South,4.6
+ORD0160,Jacket,Clothing,3,3179.37,5,West,3.8
+ORD0161,Coffee,Groceries,3,328.2,5,West,4.3
+ORD0162,Cooking Oil,Groceries,3,165.33,0,South,3.9
+ORD0163,Speaker,Electronics,2,1859.05,15,West,2.9
+ORD0164,Bookshelf,Furniture,3,7884.67,10,South,4.2
+ORD0165,Rice,Groceries,3,77.09,10,West,2.5
+ORD0166,Cooking Oil,Groceries,9,159.95,0,South,2.1
+ORD0167,Desk,Furniture,3,12100.15,15,West,2.5
+ORD0168,Coffee,Groceries,3,371.83,10,South,3.6
+ORD0169,Jacket,Clothing,2,3030.94,20,West,3.5
+ORD0170,Jeans,Clothing,3,1711.27,20,East,3.9
+ORD0171,Cooking Oil,Groceries,4,154.27,5,West,3.6
+ORD0172,Office Chair,Furniture,2,6848.53,10,North,2.0
+ORD0173,Monitor,Electronics,2,8921.52,15,North,1.9
+ORD0174,Mouse,Electronics,7,591.36,20,East,5.0
+ORD0175,Snacks,Groceries,2,49.75,10,West,4.2
+ORD0176,Rice,Groceries,3,83.87,0,South,3.3
+ORD0177,Mouse,Electronics,1,590.32,0,West,3.8
+ORD0178,Monitor,Electronics,4,9067.66,20,East,2.8
+ORD0179,Coffee,Groceries,9,365.73,0,South,2.6
+ORD0180,T-Shirt,Clothing,6,709.26,10,West,2.5
+ORD0181,Rice,Groceries,6,85.35,10,South,3.8
+ORD0182,Coffee,Groceries,6,343.44,15,North,3.2
+ORD0183,Monitor,Electronics,2,8586.39,5,North,3.4
+ORD0184,Bookshelf,Furniture,2,8034.18,5,West,2.7
+ORD0185,Cooking Oil,Groceries,3,160.8,0,East,2.9
+ORD0186,T-Shirt,Clothing,5,727.33,20,South,3.3
+ORD0187,T-Shirt,Clothing,4,752.9,5,North,4.6
+ORD0188,Headphones,Electronics,2,970.53,15,West,3.4
+ORD0189,Jeans,Clothing,5,1839.88,0,South,3.1
+ORD0190,Monitor,Electronics,5,8155.04,15,North,3.4
+ORD0191,Jacket,Clothing,5,3095.05,10,East,3.9
+ORD0192,Sneakers,Clothing,2,2881.8,10,North,2.8
+ORD0193,Lamp,Furniture,7,1436.89,10,East,4.0
+ORD0194,Jacket,Clothing,7,2980.79,5,North,4.6
+ORD0195,Speaker,Electronics,2,1877.54,10,West,3.7
+ORD0196,Mouse,Electronics,5,612.16,20,West,3.8
+ORD0197,Cooking Oil,Groceries,3,152.93,10,West,4.3
+ORD0198,Sneakers,Clothing,6,2862.28,10,West,5.0
+ORD0199,Coffee,Groceries,4,337.07,15,West,3.6
+ORD0200,Lamp,Furniture,2,1459.36,20,North,2.8
