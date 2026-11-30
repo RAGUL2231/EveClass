@@ -1,0 +1,76 @@
+Task 1 – Data exploration
+Objective: Understand the dataset.
+1. Import the dataset using Pandas.
+2. Display the first 10 records.
+3. Find the number of rows and columns.
+4. Identify missing values.
+5. Find the average, maximum and minimum unit price.
+6. Display the unique product categories.
+Libraries: Pandas
+
+Task 2 – Sales calculations
+Objective: Calculate sales performance.
+1. Calculate total sales for each order.
+2. Calculate the discount amount.
+3. Calculate revenue after discount.
+4. Find the total revenue generated.
+5. Calculate the average order value.
+Use NumPy wherever appropriate for mathematical calculations.
+
+Libraries: Pandas + NumPy
+
+Task 3 – Statistical analysis
+Objective: Understand the distribution of sales.
+1. Calculate mean sales.
+2. Calculate median sales.
+3. Calculate standard deviation.
+4. Find the 25th, 50th and 75th percentiles.
+5. Identify orders with sales above the average.
+6. Identify potential sales outliers using IQR.
+Libraries: Pandas + NumPy
+
+Task 4 – Category-wise analysis
+Objective: Compare product categories.
+1. Calculate total revenue by category.
+2. Identify the highest-revenue category.
+3. Calculate average quantity sold per category.
+4. Rank categories based on revenue.
+5. Calculate each category's contribution to total revenue.
+Libraries: Pandas + NumPy
+
+Task 5 – Data visualization
+Objective: Present analytical findings visually.
+
+Create the following charts:
+
+1. Bar chart
+
+Revenue by category.
+
+2. Histogram
+
+Distribution of order values.
+
+3. Pie chart
+
+Regional sales contribution.
+
+4. Scatter plot
+
+Quantity versus revenue.
+
+
+Libraries: Matplotlib + Pandas
+
+Task 6 – Integrated analytical challenge
+Mini Project
+Scenario: The store manager wants to know which region is performing best and whether discounts are affecting revenue.
+
+Students must:
+1. Calculate revenue for every order.
+2. Calculate average revenue by region.
+3. Calculate the correlation between discount and revenue using NumPy.
+4. Identify the best-performing region.
+5. Plot a bar chart comparing regional revenue.
+6. Create a scatter plot showing the relationship between discount and revenue.
+7. Write three observations based on their findings.
